@@ -24,6 +24,7 @@
 # diametrer as input
 dia= float(input("Enter the diameter of the circle: "))
 redius=dia/2;
-area=3.14*redius*redius;
+# area=3.14*redius*redius;
+area=3.14*(redius**2)
 print("The area of the circle is: ", area);
 #end of the code
