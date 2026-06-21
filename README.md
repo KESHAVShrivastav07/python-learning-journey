@@ -15,5 +15,7 @@ This repository contains my daily Python learning progress, practice programs, n
 - Day 01: Python setup, VS Code, print statement
 - Day 02: Variables and Data Types
 - Day 03: Operators
+- Day 04: Assignment
+- Day 05: Strings concepts & Methods
 
 I believe consistency is the key to success 🚀
